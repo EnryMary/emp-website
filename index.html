@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMP Advisory Partners LLC — Fort Lauderdale, Florida</title>
+<meta name="description" content="EMP Advisory Partners LLC is an advisory firm based in Fort Lauderdale, Florida, working in professional and lifestyle coaching and in the design and development of digital products.">
+<link rel="canonical" href="https://empadvisorypartner.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%231A2E44'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='24' fill='%23C9A96E'%3EEMP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&family=Oswald:wght@500;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1A2E44; --navy-deep:#0F1C2B; --gold:#C9A96E; --ivory:#F7F5F0;
+    --ink:#1F2933; --muted:#5B6672; --line:#E1DCD1;
+    --display:"Oswald", "Arial Narrow", Impact, sans-serif;
+    --serif:"Playfair Display", Georgia, serif;
+    --sans:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono:"JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+    /* Background photos: put hero.jpg and band.jpg next to index.html */
+    --hero-img: url("hero.jpg");
+    --band-img: url("band.jpg");
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:var(--navy)}
+  .wrap{max-width:1160px;margin:0 auto;padding-left:32px;padding-right:32px}
+
+  /* Announcement bar */
+  .announce{background:var(--navy-deep);color:var(--ivory);text-align:center;font-family:var(--display);font-size:14px;letter-spacing:.08em;text-transform:uppercase;padding:9px 16px}
+  .announce span{color:var(--gold)}
+
+  /* Header */
+  header.site{background:var(--ivory);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  header.site .bar{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--navy)}
+  .mark{display:inline-flex;align-items:center;justify-content:center;width:50px;height:50px;background:var(--navy);font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.06em;color:var(--gold)}
+  .brand-name{font-family:var(--display);font-weight:600;font-size:19px;letter-spacing:.04em;text-transform:uppercase;line-height:1.05}
+  .brand-loc{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+  nav.top{display:flex;align-items:center}
+  nav.top a{color:var(--ink);text-decoration:none;font-size:14.5px;margin-left:28px}
+  nav.top a:hover{color:#9A7B45}
+  .btn{display:inline-block;font-family:var(--sans);font-weight:600;font-size:14.5px;text-decoration:none;padding:15px 28px;border-radius:3px;transition:background .15s,color .15s}
+  .btn-gold{background:var(--gold);color:var(--navy-deep)}
+  .btn-gold:hover{background:#D8BC86}
+  .btn-light{background:var(--ivory);color:var(--navy)}
+  .btn-light:hover{background:#fff}
+  nav.top .btn{margin-left:32px;padding:12px 22px;color:var(--navy-deep)}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;color:#fff;min-height:620px;display:flex;align-items:center;
+    background:
+      linear-gradient(100deg, rgba(15,28,43,.94) 0%, rgba(15,28,43,.82) 45%, rgba(26,46,68,.55) 100%),
+      var(--hero-img) center/cover no-repeat,
+      var(--navy-deep);}
+  .hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:
+      linear-gradient(rgba(201,169,110,.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,169,110,.07) 1px, transparent 1px),
+      linear-gradient(rgba(247,245,240,.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(247,245,240,.035) 1px, transparent 1px);
+    background-size:120px 120px,120px 120px,24px 24px,24px 24px;
+    -webkit-mask-image:linear-gradient(90deg, transparent 0%, #000 55%);
+            mask-image:linear-gradient(90deg, transparent 0%, #000 55%);}
+  .hero-art{position:absolute;right:-40px;top:50%;transform:translateY(-50%);width:min(560px,52vw);opacity:.9;pointer-events:none}
+  .hero .wrap{position:relative;width:100%;padding-top:96px;padding-bottom:104px}
+  .tag{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 22px}
+  .hero h1{font-family:var(--display);font-weight:600;font-size:clamp(42px,6.4vw,76px);line-height:1.02;letter-spacing:.005em;text-transform:uppercase;margin:0 0 28px;max-width:15ch}
+  .hero .sub{font-family:var(--serif);font-size:clamp(19px,2.1vw,24px);line-height:1.45;color:rgba(255,255,255,.9);max-width:34ch;margin:0 0 40px;padding-left:22px;border-left:3px solid var(--gold)}
+  .actions{display:flex;gap:16px;flex-wrap:wrap}
+
+  /* Strip of key facts */
+  .strip{background:var(--navy);color:var(--ivory)}
+  .strip .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+  .strip div.item{padding:26px 0 26px 24px;border-left:1px solid rgba(201,169,110,.3);font-size:14.5px;color:rgba(247,245,240,.8)}
+  .strip div.item:first-child{border-left:0;padding-left:0}
+  .strip b{display:block;font-family:var(--display);font-weight:500;font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-bottom:2px}
+
+  /* Full-width photo band */
+  .photo-band{height:420px;background:
+      linear-gradient(180deg, rgba(15,28,43,.55) 0%, rgba(15,28,43,.75) 100%),
+      var(--band-img) center/cover no-repeat,
+      var(--navy);}
+
+  /* Sections */
+  section.block{padding:96px 0;border-bottom:1px solid var(--line)}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#9A7B45;margin:0 0 12px}
+  h2{font-family:var(--display);font-weight:600;font-size:clamp(32px,4vw,44px);line-height:1.08;text-transform:uppercase;color:var(--navy);margin:0 0 16px}
+  h3{font-family:var(--display);font-weight:500;font-size:24px;letter-spacing:.02em;text-transform:uppercase;color:var(--navy);margin:0 0 6px}
+  .lead{color:var(--muted);max-width:62ch;margin:0 0 44px;font-size:17px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);padding:36px 34px;position:relative}
+  .num{font-family:var(--mono);font-size:13px;color:#9A7B45;letter-spacing:.1em;margin-bottom:14px;display:block}
+  .card ul{margin:18px 0 0;padding:0;list-style:none}
+  .card li{padding:12px 0 12px 26px;border-top:1px solid var(--line);position:relative}
+  .card li:first-child{border-top:0}
+  .card li::before{content:"";position:absolute;left:0;top:21px;width:10px;height:10px;border:2px solid var(--gold)}
+
+  /* Apps */
+  .apps-sec{background:var(--navy-deep);color:var(--ivory);border-bottom:0}
+  .apps-sec h2{color:#fff}
+  .apps-sec .lead{color:rgba(247,245,240,.7)}
+  .apps-sec .kicker{color:var(--gold)}
+  .app{display:flex;gap:24px;align-items:flex-start;background:rgba(255,255,255,.03);border:1px solid rgba(201,169,110,.28);padding:34px 32px}
+  .app h3{color:#fff}
+  .app-icon{flex:none;width:72px;height:72px;border-radius:16px;background:var(--navy);border:1px solid rgba(201,169,110,.5);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:26px;color:var(--gold)}
+  .app p{margin:4px 0 0;color:rgba(247,245,240,.75)}
+  .status{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+  .status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+
+  /* Contact */
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .contact > div{background:#fff;border:1px solid var(--line);padding:30px 32px}
+  .contact dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  .contact dd{margin:0;font-size:18px;line-height:1.6}
+  .contact a{text-decoration:none;border-bottom:2px solid var(--gold)}
+
+  footer.site{background:var(--navy-deep);color:rgba(247,245,240,.65);font-size:14px;padding:34px 0;border-top:3px solid var(--gold)}
+  footer.site .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  footer.site a{color:rgba(247,245,240,.85);text-decoration:none;margin-left:22px}
+  footer.site a:hover{color:var(--gold)}
+
+  /* Legal pages: shown when the URL is /#privacy or /#terms */
+  .legal{display:none;padding:72px 0 88px}
+  .legal:target{display:block}
+  body:has(.legal:target) .home{display:none}
+  .legal .doc{max-width:800px}
+  .legal h1{font-family:var(--display);font-weight:600;font-size:44px;text-transform:uppercase;color:var(--navy);margin:0 0 6px}
+  .legal .date{font-family:var(--mono);color:var(--muted);font-size:13px;margin:0 0 36px}
+  .legal h2{font-size:22px;letter-spacing:.02em;margin:34px 0 10px}
+  .legal p,.legal li{color:#33404D}
+  .legal ul{padding-left:20px}
+  .back{display:inline-block;margin-bottom:28px;font-size:14px;text-decoration:none;color:var(--muted)}
+  .back:hover{color:var(--navy)}
+
+  @media (max-width:860px){
+    .photo-band{height:260px}
+    nav.top a:not(.btn){display:none}
+    .grid2,.contact{grid-template-columns:1fr}
+    .strip .wrap{grid-template-columns:1fr}
+    .strip div.item{border-left:0;padding-left:0;border-top:1px solid rgba(201,169,110,.3)}
+    .strip div.item:first-child{border-top:0}
+    .hero{min-height:0}
+    .hero-art{opacity:.25;width:90vw;right:-30vw}
+    section.block{padding:64px 0}
+  }
+  @media (max-width:520px){
+    .brand-name{font-size:16px}
+    nav.top .btn{display:none}
+  }
+</style>
+</head>
+<body>
+
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="EMP Advisory Partners LLC — home">
+      <span class="mark">EMP</span>
+      <span><span class="brand-name">EMP Advisory Partners</span><span class="brand-loc">LLC · Fort Lauderdale, Florida</span></span>
+    </a>
+    <nav class="top" aria-label="Main">
+      <a href="#coaching">Coaching &amp; Advisory</a>
+      <a href="#digital">Digital Products</a>
+      <a href="#apps">Our apps</a>
+      <a class="btn btn-gold" href="#contact">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HOME ============ -->
+  <div class="home" id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="tag">// EMP Advisory Partners LLC · Fort Lauderdale, Florida</p>
+        <h1>Advisory &amp; digital products for growing businesses</h1>
+        <p class="sub">An advisory firm working on two fronts: professional and lifestyle coaching, and the design and development of digital products.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="#apps">Our apps</a>
+          <a class="btn btn-light" href="#contact">Contact us</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="wrap">
+        <div class="item"><b>Coaching &amp; Advisory</b>Individual, group and business programs</div>
+        <div class="item"><b>Digital Products</b>Mobile apps and digital tools</div>
+        <div class="item"><b>Fort Lauderdale, FL</b>Florida limited liability company</div>
+      </div>
+    </div>
+
+    <section class="block" id="coaching">
+      <div class="wrap">
+        <p class="kicker">// What we do</p>
+        <h2>Two practices, one firm</h2>
+        <p class="lead">We work with individuals and family-owned businesses, and we build the digital products that support them.</p>
+        <div class="grid2">
+          <div class="card">
+            <span class="num">01</span>
+            <h3>Coaching &amp; Advisory</h3>
+            <ul>
+              <li>Individual and group coaching</li>
+              <li>Lifestyle and performance programs</li>
+              <li>Business advisory for family-owned companies in hospitality, food service and services</li>
+            </ul>
+          </div>
+          <div class="card" id="digital">
+            <span class="num">02</span>
+            <h3>Digital Products</h3>
+            <ul>
+              <li>Design, development and publishing of mobile applications</li>
+              <li>Digital tools built around real operating needs</li>
+              <li>Content creation and social media presence</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="photo-band" aria-hidden="true"></div>
+
+    <section class="block apps-sec" id="apps">
+      <div class="wrap">
+        <p class="kicker">// Our apps</p>
+        <h2>Applications by EMP Advisory Partners</h2>
+        <p class="lead">Apps designed, developed and published by EMP Advisory Partners LLC.</p>
+        <div class="grid2">
+          <div class="app">
+            <div class="app-icon" aria-hidden="true">M</div>
+            <div>
+              <h3>Mahjong Romagnolo</h3>
+              <p>A traditional Italian game, the Romagna-style Mahjong, to play with friends.</p>
+              <span class="status">Coming soon to the App Store</span>
+            </div>
+          </div>
+          <div class="app">
+            <div class="app-icon" aria-hidden="true">A</div>
+            <div>
+              <h3>App To Profit</h3>
+              <p>A management tool for restaurants and beach clubs: costs, food cost and margins.</p>
+              <span class="status">In development</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="contact" style="border-bottom:0">
+      <div class="wrap">
+        <p class="kicker">// Contact</p>
+        <h2>Get in touch</h2>
+        <dl class="contact">
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:info@empadvisorypartner.com">info@empadvisorypartner.com</a></dd>
+          </div>
+          <div>
+            <dt>Address</dt>
+            <dd>EMP Advisory Partners LLC<br>533 NE 3rd Avenue, Suite 304<br>Fort Lauderdale, FL 33301<br>United States</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ PRIVACY POLICY ============ -->
+  <article class="legal" id="privacy">
+    <div class="wrap doc">
+      <a class="back" href="#top">← Back to EMP Advisory Partners</a>
+      <h1>Privacy Policy</h1>
+      <p class="date">Effective date: November 29, 2026</p>
+
+      <p>This Privacy Policy explains how EMP Advisory Partners LLC (“EMP Advisory Partners”, “we”, “us”) handles information in connection with this website (empadvisorypartner.com) and the mobile applications we publish, including Mahjong Romagnolo and App To Profit (together, the “Services”).</p>
+
+      <h2>1. Information we collect</h2>
+      <ul>
+        <li><strong>Information you give us.</strong> When you email us or use features that require it, we may receive your name, email address and the content of your message. In our apps, this may include a username or nickname and account details you choose to provide.</li>
+        <li><strong>App usage data.</strong> To make an app work (for example, to set up a game with friends or save your data), we process the data strictly needed for that function, such as game sessions, settings and the content you enter.</li>
+        <li><strong>Technical data.</strong> Our hosting provider and the app stores may record standard technical information such as IP address, device type, operating system and crash reports.</li>
+      </ul>
+      <p>This website does not use advertising cookies or third-party tracking tools.</p>
+
+      <h2>2. How we use information</h2>
+      <ul>
+        <li>To provide, operate and maintain the Services;</li>
+        <li>To respond to your requests and communicate with you;</li>
+        <li>To fix problems and improve the Services;</li>
+        <li>To comply with legal obligations.</li>
+      </ul>
+
+      <h2>3. Sharing</h2>
+      <p>We do not sell or rent personal information. We share it only with service providers that help us run the Services (such as hosting, cloud storage and app distribution through Apple), under obligations to protect it, or when required by law.</p>
+
+      <h2>4. Retention</h2>
+      <p>We keep personal information only as long as needed for the purposes described above or as required by law. You can ask us to delete your account and related data at any time.</p>
+
+      <h2>5. Your choices and rights</h2>
+      <p>You may request access to, correction of, or deletion of your personal information by writing to <a href="mailto:info@empadvisorypartner.com">info@empadvisorypartner.com</a>. Depending on where you live, you may have additional rights under local law, and we will honor them as applicable.</p>
+
+      <h2>6. Security</h2>
+      <p>We use reasonable technical and organizational measures to protect information. No method of transmission or storage is completely secure.</p>
+
+      <h2>7. Children</h2>
+      <p>The Services are not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child has provided us information, contact us and we will delete it.</p>
+
+      <h2>8. International users</h2>
+      <p>We are based in the United States. Information may be processed in the United States and in other countries where our service providers operate.</p>
+
+      <h2>9. Changes</h2>
+      <p>We may update this policy. The effective date above shows when it was last revised.</p>
+
+      <h2>10. Contact</h2>
+      <p>EMP Advisory Partners LLC · 533 NE 3rd Avenue, Suite 304, Fort Lauderdale, FL 33301, United States · <a href="mailto:info@empadvisorypartner.com">info@empadvisorypartner.com</a></p>
+    </div>
+  </article>
+
+  <!-- ============ TERMS OF SERVICE ============ -->
+  <article class="legal" id="terms">
+    <div class="wrap doc">
+      <a class="back" href="#top">← Back to EMP Advisory Partners</a>
+      <h1>Terms of Service</h1>
+      <p class="date">Effective date: November 29, 2026</p>
+
+      <p>These Terms of Service govern your use of the website empadvisorypartner.com and the mobile applications published by EMP Advisory Partners LLC (the “Services”). By using the Services you agree to these Terms.</p>
+
+      <h2>1. Use of the Services</h2>
+      <p>You agree to use the Services lawfully and not to misuse them, interfere with their operation, or attempt to access them by means other than the interfaces we provide. You are responsible for keeping any account credentials secure.</p>
+
+      <h2>2. Apps and app stores</h2>
+      <p>Apps distributed through the Apple App Store are also subject to Apple’s Media Services Terms and Conditions. Apple is not responsible for the apps or their content. These Terms are between you and EMP Advisory Partners LLC.</p>
+
+      <h2>3. Content you provide</h2>
+      <p>You keep ownership of the content you enter in the Services. You grant us the limited permission needed to store and process it in order to operate the Services for you.</p>
+
+      <h2>4. Intellectual property</h2>
+      <p>The Services, including software, design, text and graphics, are owned by EMP Advisory Partners LLC or its licensors and are protected by law. We grant you a personal, non-exclusive, non-transferable license to use the apps on devices you own or control.</p>
+
+      <h2>5. Professional services</h2>
+      <p>Coaching and advisory engagements are governed by separate written agreements. Information on this website is general in nature and is not legal, financial, tax or medical advice.</p>
+
+      <h2>6. Disclaimer</h2>
+      <p>The Services are provided “as is” and “as available”, without warranties of any kind to the fullest extent permitted by law.</p>
+
+      <h2>7. Limitation of liability</h2>
+      <p>To the fullest extent permitted by law, EMP Advisory Partners LLC will not be liable for indirect, incidental, special or consequential damages arising from your use of the Services.</p>
+
+      <h2>8. Termination</h2>
+      <p>You may stop using the Services at any time. We may suspend or end access if these Terms are violated.</p>
+
+      <h2>9. Governing law</h2>
+      <p>These Terms are governed by the laws of the State of Florida, United States, without regard to conflict-of-law rules. Disputes will be brought in the state or federal courts located in Broward County, Florida.</p>
+
+      <h2>10. Changes</h2>
+      <p>We may update these Terms. The effective date above shows when they were last revised.</p>
+
+      <h2>11. Contact</h2>
+      <p>EMP Advisory Partners LLC · 533 NE 3rd Avenue, Suite 304, Fort Lauderdale, FL 33301, United States · <a href="mailto:info@empadvisorypartner.com">info@empadvisorypartner.com</a></p>
+    </div>
+  </article>
+</main>
+
+<footer class="site">
+  <div class="wrap row">
+    <span>© 2026 EMP Advisory Partners LLC · Fort Lauderdale, Florida</span>
+    <span><a href="#privacy">Privacy Policy</a><a href="#terms">Terms of Service</a><a href="#contact">Contact</a></span>
+  </div>
+</footer>
+
+<script>
+  // Fallback for browsers without :has() — hide the home when a legal page is open.
+  (function(){
+    function sync(){
+      var legal = location.hash === '#privacy' || location.hash === '#terms';
+      var home = document.querySelector('.home');
+      if (home) home.style.display = legal ? 'none' : '';
+      if (legal) window.scrollTo(0,0);
+    }
+    window.addEventListener('hashchange', sync);
+    sync();
+  })();
+</script>
+</body>
+</html>
