@@ -117,6 +117,14 @@
   .status{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
   .status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
 
+
+  /* Books & courses: light cards on ivory */
+  .books-sec .app{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy)}
+  .books-sec .app h3{color:var(--navy)}
+  .books-sec .app p{color:var(--muted)}
+  .books-sec .app-icon{background:var(--navy);border-color:var(--navy)}
+  .books-sec .status{color:#7D6336}
+
   /* Contact */
   .contact{display:grid;grid-template-columns:1fr 1fr;gap:28px}
   .contact > div{background:#fff;border:1px solid var(--line);padding:30px 32px}
@@ -172,6 +180,7 @@
       <a href="#coaching">Coaching &amp; Advisory</a>
       <a href="#digital">Digital Products</a>
       <a href="#apps">Our apps</a>
+      <a href="#books">Books &amp; courses</a>
       <a class="btn btn-gold" href="#contact">Contact us</a>
     </nav>
   </div>
@@ -240,6 +249,32 @@
       <div class="wrap">
         <div class="grid2">
           <div class="app">
+            <div class="app-icon" aria-hidden="true">A</div>
+            <div>
+              <h3>App To Profit</h3>
+              <p>A management tool for restaurants and beach clubs: costs, food cost and margins.</p>
+              <span class="status">In development</span>
+            </div>
+          </div>
+          <div class="app">
+            <div class="app-icon" aria-hidden="true">M</div>
+            <div>
+              <h3>Mahjong Romagnolo</h3>
+              <p>A traditional Italian game, the Romagna-style Mahjong, to play with friends.</p>
+              <span class="status">Coming soon to the App Store</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block books-sec" id="books">
+      <div class="wrap">
+        <p class="kicker">// Books &amp; courses</p>
+        <h2>Books &amp; courses</h2>
+        <p class="lead">Digital guides, e-books and courses published by EMP Advisory Partners LLC.</p>
+        <div class="grid2">
+          <div class="app">
             <div class="app-icon" aria-hidden="true">E</div>
             <div>
               <h3>Il mio rapporto di coppia: “Resto o vado via”</h3>
@@ -285,22 +320,6 @@
               <h3>Analisi Transazionale</h3>
               <p>An introduction to Transactional Analysis: understanding how we communicate and relate, to build healthier relationships.</p>
               <span class="status">Course</span>
-            </div>
-          </div>
-          <div class="app">
-            <div class="app-icon" aria-hidden="true">A</div>
-            <div>
-              <h3>App To Profit</h3>
-              <p>A management tool for restaurants and beach clubs: costs, food cost and margins.</p>
-              <span class="status">In development</span>
-            </div>
-          </div>
-          <div class="app">
-            <div class="app-icon" aria-hidden="true">M</div>
-            <div>
-              <h3>Mahjong Romagnolo</h3>
-              <p>A traditional Italian game, the Romagna-style Mahjong, to play with friends.</p>
-              <span class="status">Coming soon to the App Store</span>
             </div>
           </div>
           <div class="app">
